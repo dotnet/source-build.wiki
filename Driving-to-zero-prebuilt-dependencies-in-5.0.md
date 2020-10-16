@@ -48,6 +48,15 @@ Microsoft.XmlSerializer.Generator,2.1.0 |   |  
 NETStandard.Library,1.6.0 |   |  
 NETStandard.Library,1.6.1 |   |  
 RichCodeNav.EnvVarDump,0.1.1643-alpha |   |  
+System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |   |  
+System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |   |  
+StyleCop.Analyzers,1.2.0-beta.164 |   |  
+StyleCop.Analyzers.Unstable,1.2.0.164 |   |  
+
+# Removed with SBRP work
+
+Id, Version | Category | Owner
+-- | -- | --
 runtime.any.System.Collections,4.3.0 | removed with SBRP work |  
 runtime.any.System.Diagnostics.Tools,4.3.0 | removed with SBRP work |  
 runtime.any.System.Diagnostics.Tracing,4.3.0 | removed with SBRP work |  
@@ -109,10 +118,6 @@ runtime.win.System.Net.Sockets,4.3.0 | removed with SBRP work |  
 runtime.win.System.Runtime.Extensions,4.3.0 | removed with SBRP work |  
 runtime.win7-x64.runtime.native.System.Data.SqlClient.sni,4.3.0 | removed with SBRP work |  
 runtime.win7-x86.runtime.native.System.Data.SqlClient.sni,4.3.0 | removed with SBRP work |  
-System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |   |  
-System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |   |  
-StyleCop.Analyzers,1.2.0-beta.164 |   |  
-StyleCop.Analyzers.Unstable,1.2.0.164 |   |  
 
 # dseefeld + crummel
 
