@@ -48,16 +48,16 @@ Microsoft.XmlSerializer.Generator,2.1.0 |   |  
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
 NETStandard.Library,1.6.0 |   |  
 NETStandard.Library,1.6.1 |   |  
-NuGet.Common,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Configuration,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.DependencyResolver.Core,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Frameworks,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.LibraryModel,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Packaging,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Packaging.Core,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.ProjectModel,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Protocol,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Versioning,4.9.4+ed6e2dca9391d13b431f4eff58c5194f0ebcee13 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Common,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Configuration,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.DependencyResolver.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Frameworks,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.LibraryModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Packaging,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Packaging.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.ProjectModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Protocol,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Versioning,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
 RichCodeNav.EnvVarDump,0.1.1643-alpha |   |  
 StyleCop.Analyzers,1.2.0-beta.164 |   |  
 StyleCop.Analyzers.Unstable,1.2.0.164 |   |  
