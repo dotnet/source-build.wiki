@@ -14,7 +14,7 @@ Microsoft.AspNetCore.App.Runtime.win-x86,5.0.0-preview.8.20414.8 |   |  
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta1.20355.1 |   |  
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta2.20360.2 |   |  
 Microsoft.CodeAnalysis.PublicApiAnalyzers,3.0.0 |   |  
-Microsoft.Css.Parser,1.0.0-20200708.1 |   |  
+Microsoft.Css.Parser,1.0.0-20200708.1 |   |  @omajid
 Microsoft.Diagnostics.NETCore.Client,0.2.0-preview.20378.10 |   |  
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
 Microsoft.Diagnostics.Tracing.TraceEvent,2.0.55 |   |  
