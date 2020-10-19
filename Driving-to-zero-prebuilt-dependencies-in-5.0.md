@@ -8,9 +8,9 @@ The issue tracking this work is: <https://github.com/dotnet/source-build/issues/
 Id, Version | Category | Owner
 -- | -- | --
 Microsoft.AspNetCore.App.Ref,5.0.0-preview.8.20414.8 | SBRP (targeting pack)  |  
-Microsoft.AspNetCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20414.8 |   |  
-Microsoft.AspNetCore.App.Runtime.win-x64,5.0.0-preview.8.20414.8 |   |  
-Microsoft.AspNetCore.App.Runtime.win-x86,5.0.0-preview.8.20414.8 |   |  
+Microsoft.AspNetCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20414.8 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
+Microsoft.AspNetCore.App.Runtime.win-x64,5.0.0-preview.8.20414.8 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
+Microsoft.AspNetCore.App.Runtime.win-x86,5.0.0-preview.8.20414.8 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta1.20355.1 |   |  
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta2.20360.2 |   |  
 Microsoft.CodeAnalysis.PublicApiAnalyzers,3.0.0 |   |  
@@ -28,9 +28,9 @@ Microsoft.NETCore.App.Host.linux-x64,3.0.3 |   |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 |   |  
 Microsoft.NETCore.App.Host.win-x64,5.0.0-preview.8.20407.11 |   |  
 Microsoft.NETCore.App.Host.win-x86,5.0.0-preview.8.20407.11 |   |  
-Microsoft.NETCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20407.11 |   |  
-Microsoft.NETCore.App.Runtime.win-x64,5.0.0-preview.8.20407.11 |   |  
-Microsoft.NETCore.App.Runtime.win-x86,5.0.0-preview.8.20407.11 |   |  
+Microsoft.NETCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
+Microsoft.NETCore.App.Runtime.win-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
+Microsoft.NETCore.App.Runtime.win-x86,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.CoreDisTools,1.0.1-prerelease-00005 |   |  
 Microsoft.NETCore.DotNetAppHost,2.0.0 |   |  
 Microsoft.NETCore.DotNetAppHost,2.1.0 |   |  
