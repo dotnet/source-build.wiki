@@ -20,7 +20,7 @@ Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
 Microsoft.Diagnostics.Tracing.TraceEvent,2.0.55 |   |  
 Microsoft.DiaSymReader,1.3.0 | Add symreader repo [#1812](https://github.com/dotnet/source-build/issues/1812) |  
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
-Microsoft.IO.Redist,4.6.0 |   |  
+Microsoft.IO.Redist,4.6.0 | dotnet/runtime: libraries-packages |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
 Microsoft.NETCore.App,2.1.17 |   |  
 Microsoft.NETCore.App.Host.linux-musl-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
@@ -41,10 +41,10 @@ Microsoft.NETCore.DotNetHostPolicy,2.1.17 |   |  
 Microsoft.NETCore.DotNetHostResolver,2.0.0 |   |  
 Microsoft.NETCore.DotNetHostResolver,2.1.0 |   |  
 Microsoft.NETCore.DotNetHostResolver,2.1.17 |   |  
-Microsoft.Win32.Registry,4.6.0 |   |  
-Microsoft.Win32.Registry.AccessControl,4.6.0 |   |  
-Microsoft.Win32.SystemEvents,4.6.0 |   |  
-Microsoft.XmlSerializer.Generator,2.1.0 |   |  
+Microsoft.Win32.Registry,4.6.0 | dotnet/runtime: libraries-packages |  
+Microsoft.Win32.Registry.AccessControl,4.6.0 | dotnet/runtime: libraries-packages |  
+Microsoft.Win32.SystemEvents,4.6.0 | dotnet/runtime: libraries-packages |  
+Microsoft.XmlSerializer.Generator,2.1.0 | dotnet/runtime: libraries-packages |  
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
 NETStandard.Library,1.6.0 |   |  
 NETStandard.Library,1.6.1 |   |  
