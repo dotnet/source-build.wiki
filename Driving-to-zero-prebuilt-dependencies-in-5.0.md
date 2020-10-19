@@ -23,11 +23,11 @@ Microsoft.Docker.Sdk,1.1.0 |   |  
 Microsoft.IO.Redist,4.6.0 |   |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
 Microsoft.NETCore.App,2.1.17 |   |  
-Microsoft.NETCore.App.Host.linux-musl-x64,5.0.0-preview.8.20407.11 |   |  
+Microsoft.NETCore.App.Host.linux-musl-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 |   |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 |   |  
-Microsoft.NETCore.App.Host.win-x64,5.0.0-preview.8.20407.11 |   |  
-Microsoft.NETCore.App.Host.win-x86,5.0.0-preview.8.20407.11 |   |  
+Microsoft.NETCore.App.Host.win-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
+Microsoft.NETCore.App.Host.win-x86,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Runtime.win-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Runtime.win-x86,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
