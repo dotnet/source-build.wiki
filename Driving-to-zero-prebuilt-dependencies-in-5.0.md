@@ -13,7 +13,7 @@ Microsoft.AspNetCore.App.Runtime.win-x64,5.0.0-preview.8.20414.8 | [5.0-rc1 patc
 Microsoft.AspNetCore.App.Runtime.win-x86,5.0.0-preview.8.20414.8 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta1.20355.1 |   |  
 Microsoft.CodeAnalysis.NetAnalyzers,3.3.0-beta2.20360.2 |   |  
-Microsoft.CodeAnalysis.PublicApiAnalyzers,3.0.0 |   |  
+Microsoft.CodeAnalysis.PublicApiAnalyzers,3.0.0 | [Patch PR 1810](https://github.com/dotnet/source-build/pull/1810) | tmds
 Microsoft.Css.Parser,1.0.0-20200708.1 |   |  @omajid
 Microsoft.Diagnostics.NETCore.Client,0.2.0-preview.20378.10 |   |  
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
@@ -58,9 +58,9 @@ NuGet.Packaging.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 
 NuGet.ProjectModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
 NuGet.Protocol,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
 NuGet.Versioning,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-RichCodeNav.EnvVarDump,0.1.1643-alpha |   |  
-StyleCop.Analyzers,1.2.0-beta.164 |   |  
-StyleCop.Analyzers.Unstable,1.2.0.164 |   |  
+RichCodeNav.EnvVarDump,0.1.1643-alpha | [Patch PR 1809](https://github.com/dotnet/source-build/pull/1809) | tmds
+StyleCop.Analyzers,1.2.0-beta.164 | [Patch PR 1808](https://github.com/dotnet/source-build/pull/1808) | tmds
+StyleCop.Analyzers.Unstable,1.2.0.164 | [Patch PR 1808](https://github.com/dotnet/source-build/pull/1808) | tmds
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |   |  
 System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |   |  
 
