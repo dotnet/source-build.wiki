@@ -3,7 +3,7 @@ This page tracks the progress to zero prebuilts for the 5.0 RTM release.
 The issue tracking this work is: <https://github.com/dotnet/source-build/issues/1745>
 
 
-# Unowned
+# Open
 
 Id, Version | Category | Owner
 -- | -- | --
