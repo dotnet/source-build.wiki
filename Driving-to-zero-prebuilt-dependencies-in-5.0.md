@@ -19,7 +19,7 @@ Microsoft.Diagnostics.NETCore.Client,0.2.0-preview.20378.10 |   |  
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
 Microsoft.Diagnostics.Tracing.TraceEvent,2.0.55 |   |  
 Microsoft.DiaSymReader,1.3.0 | Add symreader repo [#1812](https://github.com/dotnet/source-build/issues/1812) |  
-Microsoft.Docker.Sdk,1.1.0 |   |  
+Microsoft.Docker.Sdk,1.1.0 | Text-only: add to SBRP |  
 Microsoft.IO.Redist,4.6.0 |   |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
 Microsoft.NETCore.App,2.1.17 |   |  
