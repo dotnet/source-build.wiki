@@ -31,7 +31,7 @@ Microsoft.NETCore.App.Host.win-x86,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](ht
 Microsoft.NETCore.App.Runtime.linux-musl-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Runtime.win-x64,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
 Microsoft.NETCore.App.Runtime.win-x86,5.0.0-preview.8.20407.11 | [5.0-rc1 patch](https://github.com/dseefeld/source-build/blob/updateRC1/patches/runtime/0023-Remove-RuntimeIdentifiers-tag-to-prevent-aspnet-pack.patch) | dseefeld
-Microsoft.NETCore.CoreDisTools,1.0.1-prerelease-00005 |   | dagood
+Microsoft.NETCore.CoreDisTools,1.0.1-prerelease-00005 | Done [PR 1822](https://github.com/dotnet/source-build/pull/1822) | tmds
 Microsoft.NETCore.DotNetAppHost,2.0.0 |   |  
 Microsoft.NETCore.DotNetAppHost,2.1.0 |   |  
 Microsoft.NETCore.DotNetAppHost,2.1.17 |   |  
