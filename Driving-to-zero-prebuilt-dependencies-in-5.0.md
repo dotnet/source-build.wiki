@@ -61,8 +61,8 @@ NuGet.Versioning,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |
 RichCodeNav.EnvVarDump,0.1.1643-alpha | [Patch PR 1809](https://github.com/dotnet/source-build/pull/1809) | tmds
 StyleCop.Analyzers,1.2.0-beta.164 | [Patch PR 1808](https://github.com/dotnet/source-build/pull/1808) | tmds
 StyleCop.Analyzers.Unstable,1.2.0.164 | [Patch PR 1808](https://github.com/dotnet/source-build/pull/1808) | tmds
-System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |   | dagood
-System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |   | dagood
+System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |   |  
+System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |   |  
 
 # Removed with SBRP work
 
