@@ -108,6 +108,7 @@ Microsoft.NETCore.Targets,1.1.3 |   |  
 Microsoft.NETCore.Targets,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld/crummel
+Microsoft.NETFramework.ReferenceAssemblies.net20,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net40,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net45,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net46,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
