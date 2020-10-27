@@ -2,6 +2,7 @@ This page tracks the progress to zero prebuilts for the 5.0 RTM release.
 
 The issue tracking this work is: <https://github.com/dotnet/source-build/issues/1745>
 
+Last update: `b5a7ad0ae` https://dev.azure.com/dnceng/internal/_build/results?buildId=865204&view=results
 
 # Open
 
