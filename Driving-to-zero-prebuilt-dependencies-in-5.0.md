@@ -34,54 +34,54 @@ Microsoft.DotNet.Web.Spa.ProjectTemplates.2.1,2.1.14 | text-only SBRP/version co
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.0,3.0.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.1,3.1.7 |   |  
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0-rc.1.20451.17 |  |  
-Microsoft.Extensions.Caching.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Caching.Memory,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Caching.Abstractions,3.1.2 |  |  
+Microsoft.Extensions.Caching.Memory,3.1.2 |  |  
 Microsoft.Extensions.Configuration,2.2.0 |  |  
-Microsoft.Extensions.Configuration,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Configuration,3.1.2 |  |  
 Microsoft.Extensions.Configuration.Abstractions,2.2.0 |  |  
-Microsoft.Extensions.Configuration.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Configuration.Abstractions,3.1.2 |  |  
 Microsoft.Extensions.Configuration.Binder,2.2.0 |  |  
-Microsoft.Extensions.Configuration.Binder,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.CommandLine,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.EnvironmentVariables,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.FileExtensions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.Ini,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.Json,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.UserSecrets,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Configuration.Xml,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Configuration.Binder,3.1.2 |  |  
+Microsoft.Extensions.Configuration.CommandLine,3.1.2 |  |  
+Microsoft.Extensions.Configuration.EnvironmentVariables,3.1.2 |  |  
+Microsoft.Extensions.Configuration.FileExtensions,3.1.2 |  |  
+Microsoft.Extensions.Configuration.Ini,3.1.2 |  |  
+Microsoft.Extensions.Configuration.Json,3.1.2 |  |  
+Microsoft.Extensions.Configuration.UserSecrets,3.1.2 |  |  
+Microsoft.Extensions.Configuration.Xml,3.1.2 |  |  
 Microsoft.Extensions.DependencyInjection,2.2.0 |  |  
-Microsoft.Extensions.DependencyInjection,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.DependencyInjection,3.1.2 |  |  
 Microsoft.Extensions.DependencyInjection.Abstractions,2.2.0 |  |  
-Microsoft.Extensions.DependencyInjection.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.DependencyModel,3.1.6 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.DependencyInjection.Abstractions,3.1.2 |  |  
+Microsoft.Extensions.DependencyModel,3.1.6 |  |  
 Microsoft.Extensions.FileProviders.Abstractions,2.2.0 |  |  
-Microsoft.Extensions.FileProviders.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.FileProviders.Composite,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.FileProviders.Abstractions,3.1.2 |  |  
+Microsoft.Extensions.FileProviders.Composite,3.1.2 |  |  
 Microsoft.Extensions.FileProviders.Physical,2.2.0 |  |  
-Microsoft.Extensions.FileProviders.Physical,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.FileProviders.Physical,3.1.2 |  |  
 Microsoft.Extensions.FileSystemGlobbing,2.2.0 |  |  
-Microsoft.Extensions.FileSystemGlobbing,3.1.1 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.FileSystemGlobbing,3.1.1 |  |  
 Microsoft.Extensions.Hosting,2.2.0 |  |  
-Microsoft.Extensions.Hosting,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Hosting,3.1.2 |  |  
 Microsoft.Extensions.Hosting.Abstractions,2.2.0 |  |  
-Microsoft.Extensions.Hosting.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Http,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Hosting.Abstractions,3.1.2 |  |  
+Microsoft.Extensions.Http,3.1.2 |  |  
 Microsoft.Extensions.Logging,2.2.0 |  |  
-Microsoft.Extensions.Logging,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Logging,3.1.2 |  |  
 Microsoft.Extensions.Logging.Abstractions,2.2.0 |  |  
-Microsoft.Extensions.Logging.Abstractions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.Configuration,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.Console,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.Debug,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.EventLog,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.EventSource,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Logging.TraceSource,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Logging.Abstractions,3.1.2 |  |  
+Microsoft.Extensions.Logging.Configuration,3.1.2 |  |  
+Microsoft.Extensions.Logging.Console,3.1.2 |  |  
+Microsoft.Extensions.Logging.Debug,3.1.2 |  |  
+Microsoft.Extensions.Logging.EventLog,3.1.2 |  |  
+Microsoft.Extensions.Logging.EventSource,3.1.2 |  |  
+Microsoft.Extensions.Logging.TraceSource,3.1.2 |  |  
 Microsoft.Extensions.Options,2.2.0 |  |  
-Microsoft.Extensions.Options,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Options.ConfigurationExtensions,3.1.2 | Fixed in RC1 | dseefeld
-Microsoft.Extensions.Options.DataAnnotations,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Options,3.1.2 |  |  
+Microsoft.Extensions.Options.ConfigurationExtensions,3.1.2 |  |  
+Microsoft.Extensions.Options.DataAnnotations,3.1.2 |  |  
 Microsoft.Extensions.Primitives,2.2.0 |  |  
-Microsoft.Extensions.Primitives,3.1.2 | Fixed in RC1 | dseefeld
+Microsoft.Extensions.Primitives,3.1.2 |  |  
 Microsoft.IO.Redist,4.6.0 | dotnet/runtime: libraries-packages |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
 Microsoft.NETCore.App,2.1.17 |   |  
