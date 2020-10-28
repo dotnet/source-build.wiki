@@ -16,7 +16,7 @@ Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to rosly
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) |  
 Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CSharp,4.4.1 |   |  
-Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 | dotnet/runtime: libraries-packages |  
+Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
@@ -82,7 +82,7 @@ Microsoft.Extensions.Options.ConfigurationExtensions,3.1.2 |  | crummel
 Microsoft.Extensions.Options.DataAnnotations,3.1.2 |  | crummel
 Microsoft.Extensions.Primitives,2.2.0 |  | crummel
 Microsoft.Extensions.Primitives,3.1.2 |  | crummel
-Microsoft.IO.Redist,4.6.0 | dotnet/runtime: libraries-packages |  
+Microsoft.IO.Redist,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
 Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
@@ -116,11 +116,11 @@ Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP / or consolidate 
 Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 |  |  
-Microsoft.Win32.Registry,4.6.0 | dotnet/runtime: libraries-packages |  
-Microsoft.Win32.Registry.AccessControl,4.6.0 | dotnet/runtime: libraries-packages |  
-Microsoft.Win32.SystemEvents,4.6.0 | dotnet/runtime: libraries-packages |  
+Microsoft.Win32.Registry,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
+Microsoft.Win32.Registry.AccessControl,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
+Microsoft.Win32.SystemEvents,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Win32.SystemEvents,4.7.0 |  |  
-Microsoft.XmlSerializer.Generator,2.1.0 | dotnet/runtime: libraries-packages |  
+Microsoft.XmlSerializer.Generator,2.1.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
