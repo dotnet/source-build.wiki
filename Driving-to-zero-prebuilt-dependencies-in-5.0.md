@@ -12,9 +12,9 @@ MicroBuild.Core,0.3.0 |  text-only SBRP  |  crummel
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack)  |  
 Microsoft.Bcl.AsyncInterfaces,1.1.1 |   |  
 Microsoft.Build.Traversal,2.1.1 |   |  
-Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 |   |  
+Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) |  
-Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 |   |  
+Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CSharp,4.4.1 |   |  
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
 Microsoft.DiaSymReader,1.3.0 | Add symreader repo [#1812](https://github.com/dotnet/source-build/issues/1812) | dagood
