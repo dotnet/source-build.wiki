@@ -22,7 +22,7 @@ Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,3.1.2 | text-only SBRP/version consolidation  |  crummel
-microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 |  |  omajid
+microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | Cyclic between dotnet/templating and dotnet/sdk. Probably SBRP. | 
 Microsoft.DotNet.Web.ItemTemplates,2.1.14 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.ItemTemplates,3.0.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.ItemTemplates,3.1.7 |  |  
