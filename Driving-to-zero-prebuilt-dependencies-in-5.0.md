@@ -85,19 +85,19 @@ Microsoft.Extensions.Primitives,2.2.0 |  | crummel
 Microsoft.Extensions.Primitives,3.1.2 |  | crummel
 Microsoft.IO.Redist,4.6.0 | dotnet/runtime: libraries-packages |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
-Microsoft.NETCore.App,2.1.17 |   |  
-Microsoft.NETCore.App.Host.linux-x64,3.0.3 |   |  
-Microsoft.NETCore.App.Host.linux-x64,3.1.7 |   |  
+Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.App.Host.linux-x64,3.1.7 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Ref,5.0.0-rc.1.20451.14 | SBRP (targeting pack)  |  
-Microsoft.NETCore.DotNetAppHost,2.0.0 |   |  
-Microsoft.NETCore.DotNetAppHost,2.1.0 |   |  
-Microsoft.NETCore.DotNetAppHost,2.1.17 |   |  
-Microsoft.NETCore.DotNetHostPolicy,2.0.0 |   |  
-Microsoft.NETCore.DotNetHostPolicy,2.1.0 |   |  
-Microsoft.NETCore.DotNetHostPolicy,2.1.17 |   |  
-Microsoft.NETCore.DotNetHostResolver,2.0.0 |   |  
-Microsoft.NETCore.DotNetHostResolver,2.1.0 |   |  
-Microsoft.NETCore.DotNetHostResolver,2.1.17 |   |  
+Microsoft.NETCore.DotNetAppHost,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostPolicy,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostResolver,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.Platforms,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,1.1.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
@@ -139,14 +139,14 @@ NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
-runtime.win-x64.Microsoft.NETCore.App,2.1.0 | removed with SBRP work |  
-runtime.win-x64.Microsoft.NETCore.DotNetAppHost,2.1.0 | removed with SBRP work |  
-runtime.win-x64.Microsoft.NETCore.DotNetHostPolicy,2.1.0 | removed with SBRP work |  
-runtime.win-x64.Microsoft.NETCore.DotNetHostResolver,2.1.0 | removed with SBRP work |  
-runtime.win-x86.Microsoft.NETCore.App,2.1.17 | removed with SBRP work |  
-runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | removed with SBRP work |  
-runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | removed with SBRP work |  
-runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | removed with SBRP work |  
+runtime.win-x64.Microsoft.NETCore.App,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x64.Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x64.Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x64.Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x86.Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 System.CodeDom,4.6.0 | SBRP | dseefeld
 System.ComponentModel.Annotations,4.5.0 |   |  
 System.ComponentModel.Annotations,4.6.0 | SBRP | dseefeld
