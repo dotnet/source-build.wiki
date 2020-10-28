@@ -17,7 +17,6 @@ Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers r
 Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CSharp,4.4.1 |   |  
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
-Microsoft.DiaSymReader,1.3.0 | Add symreader repo [#1812](https://github.com/dotnet/source-build/issues/1812) | dagood
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
