@@ -125,16 +125,16 @@ Microsoft.XmlSerializer.Generator,2.1.0 | dotnet/runtime: libraries-packages | �
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
 NETStandard.Library,1.6.1 |   |  
 NETStandard.Library,2.2.0-prerelease.19564.1 |   |  
-NuGet.Common,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Configuration,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.DependencyResolver.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Frameworks,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.LibraryModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Packaging,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Packaging.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.ProjectModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Protocol,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
-NuGet.Versioning,4.9.4 | https://github.com/dotnet/source-build/issues/1803 |  
+NuGet.Common,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Configuration,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.DependencyResolver.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Frameworks,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.LibraryModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Packaging,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Packaging.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.ProjectModel,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Protocol,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
+NuGet.Versioning,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
