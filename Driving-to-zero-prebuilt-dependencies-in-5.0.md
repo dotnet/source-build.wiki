@@ -11,7 +11,7 @@ Id, Version | Category | Owner
 MicroBuild.Core,0.3.0 |  text-only SBRP  |  crummel
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack)  |  
 Microsoft.Bcl.AsyncInterfaces,1.1.1 |   |  
-Microsoft.Build.Traversal,2.1.1 |   |  
+Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
 Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) |  
 Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
