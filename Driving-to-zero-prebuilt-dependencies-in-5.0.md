@@ -123,8 +123,8 @@ Microsoft.Win32.SystemEvents,4.6.0 | dotnet/runtime: libraries-packages |  
 Microsoft.Win32.SystemEvents,4.7.0 |  |  
 Microsoft.XmlSerializer.Generator,2.1.0 | dotnet/runtime: libraries-packages |  
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
-NETStandard.Library,1.6.1 |   |  
-NETStandard.Library,2.2.0-prerelease.19564.1 |   |  
+NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) | 
+NETStandard.Library,2.2.0-prerelease.19564.1 |   | dagood
 NuGet.Common,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
 NuGet.Configuration,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
 NuGet.DependencyResolver.Core,4.9.4 | https://github.com/dotnet/source-build/issues/1803 | dseefeld
