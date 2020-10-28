@@ -16,7 +16,7 @@ Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to rosly
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) |  
 Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CSharp,4.4.1 |   |  
-Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 |   |  
+Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 | dotnet/runtime: libraries-packages |  
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
