@@ -119,7 +119,7 @@ Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |
 Microsoft.Win32.Registry,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Win32.Registry.AccessControl,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Win32.SystemEvents,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
-Microsoft.Win32.SystemEvents,4.7.0 |  |  
+Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 Microsoft.XmlSerializer.Generator,2.1.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Mono.Cecil,0.11.2 | https://github.com/dotnet/source-build/issues/1804 |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
