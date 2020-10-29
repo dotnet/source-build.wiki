@@ -147,9 +147,9 @@ runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0]
 runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 System.CodeDom,4.6.0 | SBRP | dseefeld
-System.ComponentModel.Annotations,4.5.0 |   |  
+System.ComponentModel.Annotations,4.5.0 | Cyclic between command-line-api and dotnet/runtime, dotnet/roslyn, but unsure if used |  
 System.ComponentModel.Annotations,4.6.0 | SBRP | dseefeld
-System.ComponentModel.Annotations,4.7.0 |   |  
+System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
 System.ComponentModel.Composition,4.6.0 | SBRP | dseefeld
 System.ComponentModel.Composition.Registration,4.6.0 | SBRP | dseefeld
 System.Configuration.ConfigurationManager,4.6.0 | SBRP | dseefeld
