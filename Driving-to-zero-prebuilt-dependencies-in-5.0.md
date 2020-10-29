@@ -103,7 +103,7 @@ Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.1.9 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
-Microsoft.NETCore.Targets,1.1.3 |   |  
+Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
 Microsoft.NETCore.Targets,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld/crummel
