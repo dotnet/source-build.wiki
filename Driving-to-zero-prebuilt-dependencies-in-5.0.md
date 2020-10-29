@@ -83,7 +83,7 @@ Microsoft.Extensions.Options.DataAnnotations,3.1.2 |  | crummel
 Microsoft.Extensions.Primitives,2.2.0 |  | crummel
 Microsoft.Extensions.Primitives,3.1.2 |  | crummel
 Microsoft.IO.Redist,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
-Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 |   |  
+Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
 Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
