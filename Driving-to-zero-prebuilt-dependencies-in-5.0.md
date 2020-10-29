@@ -15,7 +15,7 @@ Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-re
 Microsoft.CodeAnalysis.CSharp.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0-rc1.20428.12 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) |  
 Microsoft.CodeAnalysis.VisualBasic.CodeStyle,3.8.0-3.20425.2 | Add CodeStyle to roslyn build | dseefeld  
-Microsoft.CSharp,4.4.1 |   |  
+Microsoft.CSharp,4.4.1 | Target net5.0 in `command-line-api` and remove packageref: now in sharedfx | dagood
 Microsoft.Diagnostics.Tracing.EventSource.Redist,2.1.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
