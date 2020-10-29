@@ -61,7 +61,7 @@ Microsoft.Extensions.FileProviders.Physical,2.2.0 |  | crummel
 Microsoft.Extensions.FileProviders.Physical,3.1.2 |  | crummel
 Microsoft.Extensions.FileSystemGlobbing,2.2.0 |  | crummel
 Microsoft.Extensions.FileSystemGlobbing,3.1.1 |  | crummel
-Microsoft.Extensions.Hosting,2.2.0 |  | crummel
+Microsoft.Extensions.Hosting,2.2.0 | Cyclic between command-line-api and dotnet/runtime, dotnet/roslyn, but unsure if used |  
 Microsoft.Extensions.Hosting,3.1.2 |  | crummel
 Microsoft.Extensions.Hosting.Abstractions,2.2.0 |  | crummel
 Microsoft.Extensions.Hosting.Abstractions,3.1.2 |  | crummel
