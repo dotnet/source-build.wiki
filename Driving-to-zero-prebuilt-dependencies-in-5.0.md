@@ -115,7 +115,7 @@ Microsoft.NETFramework.ReferenceAssemblies.net461,1.0.0 | SBRP / or consolidate 
 Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 |  |  
+Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  
 Microsoft.Win32.Registry,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Win32.Registry.AccessControl,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
 Microsoft.Win32.SystemEvents,4.6.0 | [dotnet/runtime: libraries-packages](https://github.com/dotnet/source-build/issues/1844) |  
