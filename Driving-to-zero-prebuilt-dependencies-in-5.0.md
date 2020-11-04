@@ -81,7 +81,7 @@ Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP / or consolidate 
 Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
 Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  
-Microsoft.Win32.Registry,4.6.0 | ??? | dagood
+Microsoft.Win32.Registry,4.6.0 | [Remove reference](https://github.com/dotnet/source-build/pull/1857) | dagood
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
