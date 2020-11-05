@@ -85,17 +85,17 @@ Microsoft.Win32.Registry,4.6.0 | [Remove reference](https://github.com/dotnet/so
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
-NuGet.Commands,5.8.0-preview.2.6776 |  |  
-NuGet.Common,5.8.0-preview.2.6776 |  |  
-NuGet.Configuration,5.8.0-preview.2.6776 |  |  
-NuGet.Credentials,5.8.0-preview.2.6776 |  |  
-NuGet.DependencyResolver.Core,5.8.0-preview.2.6776 |  |  
-NuGet.Frameworks,5.8.0-preview.2.6776 |  |  
-NuGet.LibraryModel,5.8.0-preview.2.6776 |  |  
-NuGet.Packaging,5.8.0-preview.2.6776 |  |  
-NuGet.ProjectModel,5.8.0-preview.2.6776 |  |  
-NuGet.Protocol,5.8.0-preview.2.6776 |  |  
-NuGet.Versioning,5.8.0-preview.2.6776 |  |  
+NuGet.Commands,5.8.0-preview.2.6776 |  | dagood
+NuGet.Common,5.8.0-preview.2.6776 |  | dagood
+NuGet.Configuration,5.8.0-preview.2.6776 |  | dagood
+NuGet.Credentials,5.8.0-preview.2.6776 |  | dagood
+NuGet.DependencyResolver.Core,5.8.0-preview.2.6776 |  | dagood
+NuGet.Frameworks,5.8.0-preview.2.6776 |  | dagood
+NuGet.LibraryModel,5.8.0-preview.2.6776 |  | dagood
+NuGet.Packaging,5.8.0-preview.2.6776 |  | dagood
+NuGet.ProjectModel,5.8.0-preview.2.6776 |  | dagood
+NuGet.Protocol,5.8.0-preview.2.6776 |  | dagood
+NuGet.Versioning,5.8.0-preview.2.6776 |  | dagood
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
@@ -112,7 +112,7 @@ runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0]
 runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.runtime.native.System.Data.SqlClient.sni,4.4.0 |  | dagood
-System.Collections.Immutable,5.0.0-preview.8.20407.11 |  |  
+System.Collections.Immutable,5.0.0-preview.8.20407.11 |  | dagood
 System.ComponentModel.Annotations,4.5.0 | Remove project | dagood
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
 System.Data.SqlClient,4.8.2 |  | dagood
