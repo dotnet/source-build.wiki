@@ -10,6 +10,7 @@ Id, Version | Category | Owner
 -- | -- | --
 Humanizer.Core,2.2.0 | [Add Humanizer repo](https://github.com/dotnet/source-build/issues/1767) |  
 MicroBuild.Core,0.3.0 |  text-only SBRP  |  crummel
+Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) | 
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack)  |  
 Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 |  |  
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
