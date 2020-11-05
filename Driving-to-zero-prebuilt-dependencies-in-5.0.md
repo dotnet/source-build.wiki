@@ -70,17 +70,17 @@ Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
 Microsoft.NETCore.Targets,2.0.0 | SBRP - Text Only | crummel
-Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net20,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net40,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net45,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net46,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net461,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP / or consolidate versions | dseefeld/crummel
-Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  
+Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net20,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net40,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net45,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net46,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net461,1.0.0 | SBRP  | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP | dseefeld
+Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  dseefeld
 Microsoft.Win32.Registry,4.6.0 | [Remove reference](https://github.com/dotnet/source-build/pull/1857) | dagood
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
@@ -128,5 +128,5 @@ System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |  |
 System.Security.Cryptography.ProtectedData,4.4.0 | SBRP | dseefeld
 System.Security.Cryptography.Xml,4.7.0 |  |  
 System.Security.Principal.Windows,4.6.0 | SBRP | dseefeld
-System.Text.Json,4.7.2 |  |  
+System.Text.Json,4.7.2 | Use PVP version | dseefeld
 System.Windows.Extensions,4.7.0 |  |  
