@@ -113,7 +113,7 @@ runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5
 runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.runtime.native.System.Data.SqlClient.sni,4.4.0 |  | dagood
 System.Collections.Immutable,5.0.0-preview.8.20407.11 |  |  
-System.ComponentModel.Annotations,4.5.0 | Cyclic between command-line-api and dotnet/runtime, dotnet/roslyn, but unsure if used |  
+System.ComponentModel.Annotations,4.5.0 | SBRP | dagood
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
 System.Data.SqlClient,4.8.2 |  | dagood
 System.Drawing.Common,4.7.0 |  |  
