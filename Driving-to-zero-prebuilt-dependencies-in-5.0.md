@@ -34,20 +34,6 @@ Microsoft.DotNet.Web.Spa.ProjectTemplates.2.1,2.1.22 | text-only SBRP/version co
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.0,3.0.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.1,3.1.8 |  |  
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 |  |  
-Microsoft.Extensions.Configuration,2.2.0 |  | crummel
-Microsoft.Extensions.Configuration.Abstractions,2.2.0 |  | crummel
-Microsoft.Extensions.Configuration.Binder,2.2.0 |  | crummel
-Microsoft.Extensions.DependencyInjection,2.2.0 |  | crummel
-Microsoft.Extensions.DependencyInjection.Abstractions,2.2.0 |  | crummel
-Microsoft.Extensions.FileProviders.Abstractions,2.2.0 |  | crummel
-Microsoft.Extensions.FileProviders.Physical,2.2.0 |  | crummel
-Microsoft.Extensions.FileSystemGlobbing,2.2.0 |  | crummel
-Microsoft.Extensions.Hosting,2.2.0 | Cyclic between command-line-api and dotnet/runtime, dotnet/roslyn, but unsure if used |  
-Microsoft.Extensions.Hosting.Abstractions,2.2.0 |  | crummel
-Microsoft.Extensions.Logging,2.2.0 |  | crummel
-Microsoft.Extensions.Logging.Abstractions,2.2.0 |  | crummel
-Microsoft.Extensions.Options,2.2.0 |  | crummel
-Microsoft.Extensions.Primitives,2.2.0 |  | crummel
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
 Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
@@ -82,7 +68,6 @@ Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP | dseefeld
 Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP | dseefeld
 Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP | dseefeld
 Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  dseefeld
-Microsoft.Win32.Registry,4.6.0 | [Remove reference](https://github.com/dotnet/source-build/pull/1857) | dagood
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
@@ -101,26 +86,18 @@ NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
-runtime.native.System.Data.SqlClient.sni,4.7.0 |  | dagood
-runtime.win-arm64.runtime.native.System.Data.SqlClient.sni,4.4.0 |  | dagood
 runtime.win-x64.Microsoft.NETCore.App,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x64.Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x64.Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x64.Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x64.runtime.native.System.Data.SqlClient.sni,4.4.0 |  | dagood
 runtime.win-x86.Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x86.runtime.native.System.Data.SqlClient.sni,4.4.0 |  | dagood
 System.Collections.Immutable,5.0.0-preview.8.20407.11 |  | dagood
-System.ComponentModel.Annotations,4.5.0 | Remove project | dagood
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
-System.Data.SqlClient,4.8.2 |  | dagood
 System.Drawing.Common,4.7.0 |  |  
 System.Reflection.Metadata,5.0.0-preview.8.20407.11 |  |  
-System.Runtime.CompilerServices.Unsafe,4.5.1 | Remove project | dagood
-System.Security.AccessControl,4.6.0 | SBRP | dseefeld
 System.Security.Cryptography.Algorithms,4.3.1 | SBRP | dseefeld
 System.Security.Cryptography.Cng,4.7.0 |  |  
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |  |  
@@ -128,6 +105,4 @@ System.Security.Cryptography.Pkcs,4.7.0 |  |
 System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 |  |  
 System.Security.Cryptography.ProtectedData,4.4.0 | SBRP | dseefeld
 System.Security.Cryptography.Xml,4.7.0 |  |  
-System.Security.Principal.Windows,4.6.0 | SBRP | dseefeld
-System.Text.Json,4.7.2 | Use PVP version | dseefeld
 System.Windows.Extensions,4.7.0 |  |  
