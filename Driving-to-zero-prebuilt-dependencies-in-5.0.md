@@ -35,28 +35,21 @@ Microsoft.DotNet.Web.Spa.ProjectTemplates.3.0,3.0.1 | text-only SBRP/version con
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.1,3.1.8 |  |  
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 |  |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
-Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Ref,5.0.0 | SBRP (targeting pack)  |  
 Microsoft.NETCore.DotNetAppHost,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetHostPolicy,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetHostResolver,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.Platforms,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,1.1.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
-Microsoft.NETCore.Platforms,2.1.2 | SBRP - Text Only |  
-Microsoft.NETCore.Platforms,2.1.9 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
-Microsoft.NETCore.Targets,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP | dseefeld
 Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
 Microsoft.NETFramework.ReferenceAssemblies.net20,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
@@ -71,33 +64,12 @@ Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  dseefeld
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK |  
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
-NuGet.Commands,5.8.0-preview.2.6776 |  | dagood
-NuGet.Common,5.8.0-preview.2.6776 |  | dagood
-NuGet.Configuration,5.8.0-preview.2.6776 |  | dagood
-NuGet.Credentials,5.8.0-preview.2.6776 |  | dagood
-NuGet.DependencyResolver.Core,5.8.0-preview.2.6776 |  | dagood
-NuGet.Frameworks,5.8.0-preview.2.6776 |  | dagood
-NuGet.LibraryModel,5.8.0-preview.2.6776 |  | dagood
-NuGet.Packaging,5.8.0-preview.2.6776 |  | dagood
-NuGet.ProjectModel,5.8.0-preview.2.6776 |  | dagood
-NuGet.Protocol,5.8.0-preview.2.6776 |  | dagood
-NuGet.Versioning,5.8.0-preview.2.6776 |  | dagood
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
-runtime.win-x64.Microsoft.NETCore.App,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x64.Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x64.Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x64.Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x86.Microsoft.NETCore.App,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x86.Microsoft.NETCore.DotNetAppHost,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x86.Microsoft.NETCore.DotNetHostPolicy,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-runtime.win-x86.Microsoft.NETCore.DotNetHostResolver,2.1.17 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-System.Collections.Immutable,5.0.0-preview.8.20407.11 |  | dagood
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
 System.Drawing.Common,4.7.0 |  |  
-System.Reflection.Metadata,5.0.0-preview.8.20407.11 |  |  
 System.Security.Cryptography.Algorithms,4.3.1 | SBRP | dseefeld
 System.Security.Cryptography.Cng,4.7.0 |  |  
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 |  |  
