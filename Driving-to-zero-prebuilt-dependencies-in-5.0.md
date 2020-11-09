@@ -16,7 +16,7 @@ Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 |  |
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
 Microsoft.CodeAnalysis.Analyzers,3.0.0 |  |  
 Microsoft.CodeAnalysis.NetAnalyzers,5.0.0 | [Add roslyn-analyzers repo](https://github.com/dotnet/source-build/issues/1745#issuecomment-714905955) | omajid
-Microsoft.Diagnostics.NETCore.Client,0.2.0-preview.20419.2 |  |  
+Microsoft.Diagnostics.NETCore.Client,0.2.0-preview.20419.2 |  | dagood
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
