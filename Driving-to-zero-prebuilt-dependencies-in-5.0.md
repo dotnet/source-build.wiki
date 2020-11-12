@@ -23,15 +23,15 @@ microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | [Cyclic, ref-only.](htt
 Microsoft.DotNet.Web.ItemTemplates,2.1.22 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.ItemTemplates,3.0.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.ItemTemplates,3.1.8 | text-only SBRP/version consolidation  |  crummel
-Microsoft.DotNet.Web.ItemTemplates,5.0.0 |  |  
+Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP |  
 Microsoft.DotNet.Web.ProjectTemplates.2.1,2.1.22 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.ProjectTemplates.3.0,3.0.1 | text-only SBRP/version consolidation  |  crummel
-Microsoft.DotNet.Web.ProjectTemplates.3.1,3.1.8 |  |  
-Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 |  |  
+Microsoft.DotNet.Web.ProjectTemplates.3.1,3.1.8 | text-only SBRP |  
+Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
 Microsoft.DotNet.Web.Spa.ProjectTemplates.2.1,2.1.22 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.3.0,3.0.1 | text-only SBRP/version consolidation  |  crummel
-Microsoft.DotNet.Web.Spa.ProjectTemplates.3.1,3.1.8 |  |  
-Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 |  |  
+Microsoft.DotNet.Web.Spa.ProjectTemplates.3.1,3.1.8 | text-only SBRP |  
+Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
