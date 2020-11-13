@@ -55,11 +55,11 @@ NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
-System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
+System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref | dseefeld
 System.Drawing.Common,4.7.0 | SBRP [PR#187](https://github.com/dotnet/source-build-reference-packages/pull/187) | dseefeld 
-System.Security.Cryptography.Cng,4.7.0 |  |  
+System.Security.Cryptography.Cng,4.7.0 | SBRP | dseefeld
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828)  | tmds
-System.Security.Cryptography.Pkcs,4.7.0 |  |  
+System.Security.Cryptography.Pkcs,4.7.0 | SBRP | dseefeld
 System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828) | tmds
-System.Security.Cryptography.Xml,4.7.0 |  |  
+System.Security.Cryptography.Xml,4.7.0 | SBRP | dseefeld
 System.Windows.Extensions,4.7.0 | SBRP [PR#187](https://github.com/dotnet/source-build-reference-packages/pull/187) | dseefeld 
