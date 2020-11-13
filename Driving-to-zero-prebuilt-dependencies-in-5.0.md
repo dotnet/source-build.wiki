@@ -49,17 +49,17 @@ Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK | dagood
-NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
-NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
+NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) | dseefeld
+NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) | dseefeld
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
-System.Drawing.Common,4.7.0 |  |  
+System.Drawing.Common,4.7.0 | SBRP | dseefeld 
 System.Security.Cryptography.Cng,4.7.0 |  |  
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828)  | tmds
 System.Security.Cryptography.Pkcs,4.7.0 |  |  
 System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828) | tmds
 System.Security.Cryptography.Xml,4.7.0 |  |  
-System.Windows.Extensions,4.7.0 |  |  
+System.Windows.Extensions,4.7.0 | SBRP | dseefeld 
