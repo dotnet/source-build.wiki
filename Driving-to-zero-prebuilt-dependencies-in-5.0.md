@@ -48,17 +48,6 @@ Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
-Microsoft.NETFramework.ReferenceAssemblies,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net20,1.0.0-preview.2 | SBRP / or consolidate versions | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net40,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net45,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net46,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net461,1.0.0 | SBRP  | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net462,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net47,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net472,1.0.0 | SBRP | dseefeld
-Microsoft.NETFramework.ReferenceAssemblies.net48,1.0.0 | SBRP |  dseefeld
 Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK | dagood
 NETStandard.Library,1.6.1 | SBRP (dotnet/standard removed from `master`) |  
 NETStandard.Library,2.2.0-prerelease.19564.1 | SBRP (dotnet/standard removed from `master`) |  
@@ -68,11 +57,9 @@ NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref |  
 System.Drawing.Common,4.7.0 |  |  
-System.Security.Cryptography.Algorithms,4.3.1 | SBRP | dseefeld
 System.Security.Cryptography.Cng,4.7.0 |  |  
-System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | Consolidate version | dseefeld 
+System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828)  | tmds
 System.Security.Cryptography.Pkcs,4.7.0 |  |  
-System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 | Consolidate version | dseefeld 
-System.Security.Cryptography.ProtectedData,4.4.0 | SBRP | dseefeld
+System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828) | tmds
 System.Security.Cryptography.Xml,4.7.0 |  |  
 System.Windows.Extensions,4.7.0 |  |  
