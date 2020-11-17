@@ -11,7 +11,7 @@ Id, Version | Category | Owner
 Humanizer.Core,2.2.0 | [Add Humanizer repo](https://github.com/dotnet/source-build/issues/1767) |  
 Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
-Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 | SBRP |  
+Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 | SBRP | crummel
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
 Microsoft.CodeAnalysis.FxCopAnalyzers,3.3.0 | | 
 Microsoft.CodeAnalysis.VersionCheckAnalyzer,3.3.0 | | 
