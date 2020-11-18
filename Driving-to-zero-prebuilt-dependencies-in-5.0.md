@@ -8,7 +8,7 @@ Last update: trimmed based on `e3a0069` baseline. https://dev.azure.com/dnceng/i
 
 Id, Version | Category | Owner
 -- | -- | --
-Humanizer.Core,2.2.0 | [Add Humanizer repo](https://github.com/dotnet/source-build/issues/1767) |  
+Humanizer.Core,2.2.0 | [Add Humanizer repo](https://github.com/dotnet/source-build/issues/1767), [PR #1895](https://github.com/dotnet/source-build/pull/1895/) |  omajid
 Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 | SBRP | crummel
