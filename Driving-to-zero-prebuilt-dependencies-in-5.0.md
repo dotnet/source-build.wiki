@@ -13,9 +13,9 @@ Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime i
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 | SBRP | crummel
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
-Microsoft.CodeAnalysis.FxCopAnalyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | 
-Microsoft.CodeAnalysis.VersionCheckAnalyzer,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | 
-Microsoft.CodeQuality.Analyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | 
+Microsoft.CodeAnalysis.FxCopAnalyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | dagood
+Microsoft.CodeAnalysis.VersionCheckAnalyzer,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | dagood
+Microsoft.CodeQuality.Analyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | dagood
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
@@ -25,7 +25,7 @@ Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP |
 Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
-Microsoft.NetCore.Analyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | 
+Microsoft.NetCore.Analyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | dagood
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
