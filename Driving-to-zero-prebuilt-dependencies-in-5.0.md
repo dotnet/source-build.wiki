@@ -21,9 +21,9 @@ Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version conso
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,3.1.8 | text-only SBRP/version consolidation  |  crummel
 microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | [Cyclic, ref-only.](https://github.com/dotnet/templating/issues/2651) SBRP. | 
-Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP |  
-Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
-Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP |  
+Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP | crummel
+Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
+Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
 Microsoft.NetCore.Analyzers,3.3.0 | [Unused, trim?](https://github.com/dotnet/source-build/issues/1893) | dagood
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
