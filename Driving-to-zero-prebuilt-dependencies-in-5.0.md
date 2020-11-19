@@ -38,7 +38,7 @@ Microsoft.NETCore.Platforms,2.1.2 | SBRP - Text Only |
 Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
-Microsoft.Win32.SystemEvents,4.7.0 | Should accept dotnet/runtime Microsoft.Win32.SystemEvents 5.0: included in SDK | dagood
+Microsoft.Win32.SystemEvents,4.7.0 | SBRP | dagood
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
