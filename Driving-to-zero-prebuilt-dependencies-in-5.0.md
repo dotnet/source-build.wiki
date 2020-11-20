@@ -32,9 +32,9 @@ Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://git
 Microsoft.NETCore.Platforms,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,1.1.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
-Microsoft.NETCore.Platforms,2.1.2 | SBRP - Text Only | 
+Microsoft.NETCore.Platforms,2.1.2 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
-Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
+Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
