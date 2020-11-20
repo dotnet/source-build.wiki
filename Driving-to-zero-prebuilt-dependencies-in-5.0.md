@@ -2,7 +2,7 @@ This page tracks the progress to zero prebuilts for the 5.0 RTM release.
 
 The issue tracking this work is: <https://github.com/dotnet/source-build/issues/1745>
 
-Last update: trimmed based on `5deb944` baseline. https://dev.azure.com/dnceng/internal/_build/results?buildId=893500&view=results
+Last update: trimmed based on `be5787e` baseline. https://dev.azure.com/dnceng/internal/_build/results?buildId=894097&view=results
 
 # Open
 
@@ -41,8 +41,6 @@ NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref | dseefeld
 System.Security.Cryptography.Cng,4.7.0 | SBRP | dseefeld
-System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828)  | tmds
 System.Security.Cryptography.Pkcs,4.7.0 | SBRP | dseefeld
-System.Security.Cryptography.Pkcs,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828) | tmds
 System.Security.Cryptography.Xml,4.7.0 | SBRP | dseefeld
 System.Windows.Extensions,4.7.0 | SBRP [PR#187](https://github.com/dotnet/source-build-reference-packages/pull/187) | dseefeld 
