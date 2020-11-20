@@ -2,16 +2,14 @@ This page tracks the progress to zero prebuilts for the 5.0 RTM release.
 
 The issue tracking this work is: <https://github.com/dotnet/source-build/issues/1745>
 
-Last update: trimmed based on `0f08c08` baseline. https://dev.azure.com/dnceng/internal/_build/results?buildId=892753
+Last update: trimmed based on `5deb944` baseline. https://dev.azure.com/dnceng/internal/_build/results?buildId=893500&view=results
 
 # Open
 
 Id, Version | Category | Owner
 -- | -- | --
-Humanizer.Core,2.2.0 | [Add Humanizer repo](https://github.com/dotnet/source-build/issues/1767), [PR #1895](https://github.com/dotnet/source-build/pull/1895/) |  omajid
 Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
-Microsoft.AspNetCore.Components.WebAssembly.Templates,3.2.1 | SBRP | crummel
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
 Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) |  
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
@@ -35,16 +33,13 @@ Microsoft.NETCore.Platforms,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,1.1.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.1.2 | SBRP - Text Only | 
-Microsoft.NETCore.Platforms,3.1.0 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Targets,1.1.3 | SBRP - Text Only |  
-Microsoft.Win32.SystemEvents,4.7.0 | SBRP | dagood
 NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
 System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref | dseefeld
-System.Drawing.Common,4.7.0 | SBRP [PR#187](https://github.com/dotnet/source-build-reference-packages/pull/187) | dseefeld 
 System.Security.Cryptography.Cng,4.7.0 | SBRP | dseefeld
 System.Security.Cryptography.Cng,5.0.0-preview.3.20214.6 | [Consolidate version](https://github.com/dotnet/source-build/pull/1828)  | tmds
 System.Security.Cryptography.Pkcs,4.7.0 | SBRP | dseefeld
