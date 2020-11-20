@@ -20,8 +20,8 @@ Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
 Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only |  
-Microsoft.NETCore.App.Host.linux-x64,3.0.3 |  | dagood
-Microsoft.NETCore.App.Host.linux-x64,3.1.7 |  | dagood
+Microsoft.NETCore.App.Host.linux-x64,3.0.3 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | 
+Microsoft.NETCore.App.Host.linux-x64,3.1.7 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | 
 Microsoft.NETCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.NETCore.DotNetAppHost,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
 Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
