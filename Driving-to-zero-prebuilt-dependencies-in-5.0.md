@@ -23,12 +23,12 @@ Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only [SBRP#192 (done)
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | collab
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | collab
 Microsoft.NETCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
-Microsoft.NETCore.DotNetAppHost,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostPolicy,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostResolver,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
-Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) |  
+Microsoft.NETCore.DotNetAppHost,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
+Microsoft.NETCore.DotNetAppHost,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
+Microsoft.NETCore.DotNetHostPolicy,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
+Microsoft.NETCore.DotNetHostPolicy,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
+Microsoft.NETCore.DotNetHostResolver,2.0.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
+Microsoft.NETCore.DotNetHostResolver,2.1.0 | [sbrp OR target net5.0](https://github.com/dotnet/source-build/pull/1834#issuecomment-717534009) | dagood
 Microsoft.NETCore.Platforms,1.0.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,1.1.1 | SBRP - Text Only | crummel
 Microsoft.NETCore.Platforms,2.0.0 | SBRP - Text Only | crummel
