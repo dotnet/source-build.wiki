@@ -15,7 +15,7 @@ Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,3.1.8 | text-only SBRP/version consolidation  |  crummel
-microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | [Cyclic, ref-only.](https://github.com/dotnet/templating/issues/2651) SBRP. | 
+microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | [Cyclic, ref-only.](https://github.com/dotnet/templating/issues/2651) SBRP[#194](https://github.com/dotnet/source-build-reference-packages/pull/194). | dagood
 Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
@@ -39,8 +39,8 @@ NUnit3.DotNetNew.Template,1.5.3 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.6.5 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.7.2 | SBRP - Text Only | crummel
 NUnit3.DotNetNew.Template,1.8.1 | SBRP - Text Only | crummel
-System.ComponentModel.Annotations,4.7.0 | SBRP for dotnet/runtime libraries ref | dseefeld
-System.Security.Cryptography.Cng,4.7.0 | SBRP | dseefeld
-System.Security.Cryptography.Pkcs,4.7.0 | SBRP | dseefeld
-System.Security.Cryptography.Xml,4.7.0 | SBRP | dseefeld
-System.Windows.Extensions,4.7.0 | SBRP [PR#187](https://github.com/dotnet/source-build-reference-packages/pull/187) | dseefeld 
+System.ComponentModel.Annotations,4.7.0 | SBRP [PR#193](https://github.com/dotnet/source-build-reference-packages/pull/193) | dseefeld 
+System.Security.Cryptography.Cng,4.7.0 | SBRP [PR#193](https://github.com/dotnet/source-build-reference-packages/pull/193) | dseefeld 
+System.Security.Cryptography.Pkcs,4.7.0 | SBRP [PR#193](https://github.com/dotnet/source-build-reference-packages/pull/193) | dseefeld 
+System.Security.Cryptography.Xml,4.7.0 | SBRP [PR#193](https://github.com/dotnet/source-build-reference-packages/pull/193) | dseefeld 
+System.Windows.Extensions,4.7.0 | SBRP [PR#193](https://github.com/dotnet/source-build-reference-packages/pull/193) | dseefeld 
