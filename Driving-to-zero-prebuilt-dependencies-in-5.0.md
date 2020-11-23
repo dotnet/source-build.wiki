@@ -11,7 +11,7 @@ Id, Version | Category | Owner
 Microsoft.AspNetCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
 Microsoft.Build.Traversal,2.1.1 | SBRP https://github.com/dotnet/source-build-reference-packages/pull/172 | crummel
-Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) | dagood
+Microsoft.Docker.Sdk,1.1.0 | Text-only [#1813](https://github.com/dotnet/source-build/issues/1813) SBRP[#192](https://github.com/dotnet/source-build-reference-packages/pull/192)(done) | dagood
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,3.1.8 | text-only SBRP/version consolidation  |  crummel
@@ -19,7 +19,7 @@ microsoft.dotnet.templateLocator,5.0.100-rc.1.20421.19 | [Cyclic, ref-only.](htt
 Microsoft.DotNet.Web.ItemTemplates,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
 Microsoft.DotNet.Web.Spa.ProjectTemplates.5.0,5.0.0 | text-only SBRP | crummel
-Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only | dagood
+Microsoft.NET.Sdk.IL,5.0.0-preview.8.20359.4 | SBRP - Text Only [SBRP#192 (done)](https://github.com/dotnet/source-build-reference-packages/pull/192) | dagood
 Microsoft.NETCore.App.Host.linux-x64,3.0.3 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | 
 Microsoft.NETCore.App.Host.linux-x64,3.1.7 | Remove, or net5.0 TFM [#1905](https://github.com/dotnet/source-build/issues/1905) | 
 Microsoft.NETCore.App.Ref,5.0.0 | SBRP (targeting pack) Blocked on [runtime issue 44646](https://github.com/dotnet/runtime/issues/44646) | dseefeld
