@@ -8,8 +8,8 @@ Last update: trimmed based on `dee899c` baseline. Based on PR CI (accuracy *may*
 
 Id, Version | Category | Owner
 -- | -- | --
-Microsoft.AspNetCore.App.Ref,5.0.0 | 🔜 SBRP (targeting pack) | dseefeld
-Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | 🔜 SBRP (targeting pack) | dseefeld
+Microsoft.AspNetCore.App.Ref,5.0.0 | 💥 SBRP (targeting pack) Blocked on [runtime issue 45183](https://github.com/dotnet/runtime/issues/45183) | dseefeld
+Microsoft.AspNetCore.App.Ref,5.0.0-rc.1.20451.17 | 💥 SBRP (targeting pack) Blocked on [runtime issue 45183](https://github.com/dotnet/runtime/issues/45183) | dseefeld
 Microsoft.Build.Traversal,2.1.1 | 👉 text-only SBRP [#199](https://github.com/dotnet/source-build-reference-packages/pull/199) | dagood
 Microsoft.DotNet.Common.ItemTemplates,1.0.2-beta3 | 👉 text-only SBRP/version consolidation  |  crummel
 Microsoft.DotNet.Common.ItemTemplates,2.0.0-preview8.19373.1 | 👉 text-only SBRP/version consolidation  |  crummel
